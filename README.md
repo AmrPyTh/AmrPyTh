@@ -28,7 +28,7 @@ Python · PyTorch · TensorFlow · Hugging Face Transformers · Scikit-learn · 
 
 ## Background
 
-B.Sc. in Mechatronics Engineering, Higher Technological Institute, Beni Suef. AI Instructor at iSchool.
+B.Sc. in Mechatronics Technology, Higher Technological Institute, Beni Suef. AI Instructor at iSchool.
 
 ## Connect
 
