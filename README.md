@@ -13,7 +13,7 @@ I build practical AI systems with Python, connecting models to backends, apps, a
 
 ## Core technologies
 
-Python · PyTorch · TensorFlow · Hugging Face Transformers · Scikit-learn · OpenCV · SQL · FastAPI · Docker · Streamlit · Qdrant · Ollama
+Python · PyTorch · TensorFlow · Hugging Face Transformers · Scikit-learn · OpenCV · SQL · FastAPI · React · TypeScript · Docker · Streamlit · Qdrant · Ollama
 
 ## Featured project
 
@@ -28,7 +28,9 @@ Python · PyTorch · TensorFlow · Hugging Face Transformers · Scikit-learn · 
 
 ## Background
 
-B.Sc. in Mechatronics Technology, Higher Technological Institute, Beni Suef. AI Instructor at iSchool.
+B.Sc. in Mechatronics Technology, Higher Technological Institute, Beni Suef. AI Instructor at iSchool (2026).
+
+Open to AI Engineer and LLM Engineer roles, including relocation and remote work.
 
 ## Connect
 
